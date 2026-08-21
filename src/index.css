@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply transition-colors duration-200;
+  }
+
+  button {
+    @apply transition-all duration-150;
+  }
+
+  body {
+    @apply bg-neutral-50 text-neutral-900 font-sans;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-4 py-2 bg-blue-600 text-white rounded-lg font-medium shadow-lg hover:bg-blue-700 active:bg-blue-800 transition-all duration-150;
+  }
+
+  .btn-secondary {
+    @apply px-4 py-2 bg-neutral-200 text-neutral-900 rounded-lg font-medium shadow-md hover:bg-neutral-300 active:bg-neutral-400 transition-all duration-150;
+  }
+
+  .btn-ghost {
+    @apply px-4 py-2 text-blue-600 hover:bg-blue-50 rounded-lg font-medium transition-colors duration-150;
+  }
+
+  .card {
+    @apply bg-white rounded-xl shadow-lg border border-neutral-200 p-6 hover:shadow-xl transition-all duration-300;
+  }
+
+  .card-compact {
+    @apply bg-white rounded-lg shadow-md border border-neutral-200 p-4;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium;
+  }
+
+  .badge-success {
+    @apply bg-emerald-100 text-emerald-700;
+  }
+
+  .badge-warning {
+    @apply bg-amber-100 text-amber-700;
+  }
+
+  .badge-error {
+    @apply bg-rose-100 text-rose-700;
+  }
+
+  .badge-info {
+    @apply bg-blue-100 text-blue-700;
+  }
+}
+
+/* Glass effect */
+.glass-effect {
+  @apply backdrop-blur-sm bg-white/80 border border-neutral-200/50;
+}
+
+/* Depth levels */
+.depth-1 {
+  @apply shadow-md;
+}
+
+.depth-2 {
+  @apply shadow-lg;
+}
+
+.depth-3 {
+  @apply shadow-xl;
+}
+
